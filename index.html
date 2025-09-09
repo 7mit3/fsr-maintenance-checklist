@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSR Services - Roof Maintenance Inspection Checklist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="form-header">
+            <div class="brand-section">
+                <div class="logo-placeholder">
+                    <div class="logo-icon">FSR</div>
+                    <div class="logo-text">
+                        <h1>FSR Services</h1>
+                        <p class="tagline">We Know Roofing</p>
+                    </div>
+                </div>
+                <div class="company-info">
+                    <div class="info-line">28 Years of Experience</div>
+                    <div class="info-line">Licensed & Insured | BBB A+ Rating</div>
+                    <div class="info-line">Houston, Texas | (281) 852-9555</div>
+                    <div class="info-line">www.fsrservices.com</div>
+                </div>
+            </div>
+            <div class="form-title-section">
+                <h2>Roof Maintenance Inspection Checklist</h2>
+                <p class="subtitle">Ongoing Maintenance Program for Existing Clients</p>
+                <div class="form-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0% Complete</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Form Content -->
+        <form id="fsrMaintenanceChecklist" class="form-content">
+            <!-- Inspection Information Section -->
+            <div class="form-section active" id="inspection-info">
+                <h3>Inspection Information</h3>
+                <div class="field-row">
+                    <div class="field-group">
+                        <label for="inspectionDate">Inspection Date *</label>
+                        <input type="date" id="inspectionDate" name="inspectionDate" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="inspectedBy">Inspected By *</label>
+                        <input type="text" id="inspectedBy" name="inspectedBy" required>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label for="contactInfo">Contact Information</label>
+                    <input type="text" id="contactInfo" name="contactInfo" placeholder="Phone, email, or other contact details">
+                </div>
+                <div class="field-row">
+                    <div class="field-group">
+                        <label for="customerName">Customer Name *</label>
+                        <input type="text" id="customerName" name="customerName" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="propertyAddress">Property Address *</label>
+                        <input type="text" id="propertyAddress" name="propertyAddress" required>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label for="lastInspectionDate">Last Inspection Date</label>
+                    <input type="date" id="lastInspectionDate" name="lastInspectionDate">
+                </div>
+            </div>
+
+            <!-- Exterior Assessment Section -->
+            <div class="form-section" id="exterior-assessment">
+                <h3>Exterior Assessment</h3>
+
+                <!-- Exterior Walls -->
+                <div class="inspection-item">
+                    <h4>Exterior Walls</h4>
+                    <p class="check-description">Check for signs of...</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="exteriorWalls_leaks" value="checked">
+                                <span class="checkmark"></span>
+                                Leaks
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_leaks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_leaks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_leaks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="exteriorWalls_staining" value="checked">
+                                <span class="checkmark"></span>
+                                Staining
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_staining_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_staining_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_staining_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="exteriorWalls_missingMortar" value="checked">
+                                <span class="checkmark"></span>
+                                Missing Mortar
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_missingMortar_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_missingMortar_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_missingMortar_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="exteriorWalls_cracks" value="checked">
+                                <span class="checkmark"></span>
+                                Cracks
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_cracks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_cracks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="exteriorWalls_cracks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="exteriorWalls_notes">Notes</label>
+                        <textarea id="exteriorWalls_notes" name="exteriorWalls_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Roof Edges -->
+                <div class="inspection-item">
+                    <h4>Roof Edges</h4>
+                    <p class="check-description">Check for deterioration</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="roofEdges_deterioration" value="checked">
+                                <span class="checkmark"></span>
+                                Deterioration Present
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="roofEdges_deterioration_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="roofEdges_deterioration_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="roofEdges_deterioration_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="roofEdges_notes">Notes</label>
+                        <textarea id="roofEdges_notes" name="roofEdges_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Fascia/Coping -->
+                <div class="inspection-item">
+                    <h4>Fascia/Coping</h4>
+                    <p class="check-description">Check for signs of...</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="fasciaCoping_leaks" value="checked">
+                                <span class="checkmark"></span>
+                                Leaks
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_leaks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_leaks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_leaks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="fasciaCoping_staining" value="checked">
+                                <span class="checkmark"></span>
+                                Staining
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_staining_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_staining_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_staining_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="fasciaCoping_missingMortar" value="checked">
+                                <span class="checkmark"></span>
+                                Missing Mortar
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_missingMortar_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_missingMortar_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fasciaCoping_missingMortar_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="fasciaCoping_notes">Notes</label>
+                        <textarea id="fasciaCoping_notes" name="fasciaCoping_notes" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interior Assessment Section -->
+            <div class="form-section" id="interior-assessment">
+                <h3>Interior Assessment</h3>
+
+                <!-- Interior Walls -->
+                <div class="inspection-item">
+                    <h4>Interior Walls</h4>
+                    <p class="check-description">Check for signs of leaks</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interiorWalls_leaks" value="checked">
+                                <span class="checkmark"></span>
+                                Leaks Present
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorWalls_leaks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorWalls_leaks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorWalls_leaks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="interiorWalls_notes">Notes</label>
+                        <textarea id="interiorWalls_notes" name="interiorWalls_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Ceilings -->
+                <div class="inspection-item">
+                    <h4>Ceilings</h4>
+                    <p class="check-description">Check for signs of leaks</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="ceilings_leaks" value="checked">
+                                <span class="checkmark"></span>
+                                Leaks Present
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="ceilings_leaks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="ceilings_leaks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="ceilings_leaks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="ceilings_notes">Notes</label>
+                        <textarea id="ceilings_notes" name="ceilings_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Interior Roof Deck -->
+                <div class="inspection-item">
+                    <h4>Interior Roof Deck</h4>
+                    <p class="check-description">Check for signs of...</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interiorRoofDeck_leaks" value="checked">
+                                <span class="checkmark"></span>
+                                Leaks
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_leaks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_leaks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_leaks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interiorRoofDeck_deterioration" value="checked">
+                                <span class="checkmark"></span>
+                                Deterioration
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_deterioration_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_deterioration_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_deterioration_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interiorRoofDeck_mold" value="checked">
+                                <span class="checkmark"></span>
+                                Mold
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_mold_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_mold_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="interiorRoofDeck_mold_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="interiorRoofDeck_notes">Notes</label>
+                        <textarea id="interiorRoofDeck_notes" name="interiorRoofDeck_notes" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Roof Structure Section -->
+            <div class="form-section" id="roof-structure">
+                <h3>Roof Structure Assessment</h3>
+
+                <!-- Expansion Joints -->
+                <div class="inspection-item">
+                    <h4>Expansion Joints</h4>
+                    <p class="check-description">Check for signs of...</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="expansionJoints_excessiveMovement" value="checked">
+                                <span class="checkmark"></span>
+                                Excessive Movement
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_excessiveMovement_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_excessiveMovement_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_excessiveMovement_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="expansionJoints_leaks" value="checked">
+                                <span class="checkmark"></span>
+                                Leaks
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_leaks_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_leaks_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_leaks_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="expansionJoints_deterioration" value="checked">
+                                <span class="checkmark"></span>
+                                Deterioration
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_deterioration_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_deterioration_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="expansionJoints_deterioration_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="expansionJoints_notes">Notes</label>
+                        <textarea id="expansionJoints_notes" name="expansionJoints_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Field of Roof -->
+                <div class="inspection-item">
+                    <h4>Field of Roof</h4>
+                    <p class="check-description">Check substrate firmness, damage/deficiencies, and fasteners</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="fieldOfRoof_substrateFirmness" value="checked">
+                                <span class="checkmark"></span>
+                                Substrate Firmness Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_substrateFirmness_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_substrateFirmness_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_substrateFirmness_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="fieldOfRoof_damageDeficiencies" value="checked">
+                                <span class="checkmark"></span>
+                                Damage/Deficiencies
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_damageDeficiencies_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_damageDeficiencies_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_damageDeficiencies_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="fieldOfRoof_looseFasteners" value="checked">
+                                <span class="checkmark"></span>
+                                Loose Fasteners
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_looseFasteners_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_looseFasteners_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="fieldOfRoof_looseFasteners_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="fieldOfRoof_notes">Notes</label>
+                        <textarea id="fieldOfRoof_notes" name="fieldOfRoof_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Penetrations -->
+                <div class="inspection-item">
+                    <h4>Penetrations</h4>
+                    <p class="check-description">Check all pitch pans and inspect pipe boots</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="penetrations_pitchPans" value="checked">
+                                <span class="checkmark"></span>
+                                Pitch Pan Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="penetrations_pitchPans_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="penetrations_pitchPans_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="penetrations_pitchPans_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="penetrations_pipeBoots" value="checked">
+                                <span class="checkmark"></span>
+                                Pipe Boot Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="penetrations_pipeBoots_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="penetrations_pipeBoots_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="penetrations_pipeBoots_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="penetrations_notes">Notes</label>
+                        <textarea id="penetrations_notes" name="penetrations_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Base Flashings -->
+                <div class="inspection-item">
+                    <h4>Base Flashings</h4>
+                    <p class="check-description">Check attachment, counterflashings, and signs of movement</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="baseFlashings_attachment" value="checked">
+                                <span class="checkmark"></span>
+                                Attachment Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_attachment_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_attachment_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_attachment_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="baseFlashings_counterflashings" value="checked">
+                                <span class="checkmark"></span>
+                                Counterflashing Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_counterflashings_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_counterflashings_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_counterflashings_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="baseFlashings_movement" value="checked">
+                                <span class="checkmark"></span>
+                                Signs of Movement
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_movement_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_movement_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="baseFlashings_movement_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="baseFlashings_notes">Notes</label>
+                        <textarea id="baseFlashings_notes" name="baseFlashings_notes" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Systems Assessment Section -->
+            <div class="form-section" id="systems-assessment">
+                <h3>Systems Assessment</h3>
+
+                <!-- Metal -->
+                <div class="inspection-item">
+                    <h4>Metal Components</h4>
+                    <p class="check-description">Check attachment, paint rusted metal, re-caulk as necessary</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="metal_attachment" value="checked">
+                                <span class="checkmark"></span>
+                                Attachment Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_attachment_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_attachment_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_attachment_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="metal_rust" value="checked">
+                                <span class="checkmark"></span>
+                                Rust Present (needs painting)
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_rust_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_rust_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_rust_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="metal_caulking" value="checked">
+                                <span class="checkmark"></span>
+                                Re-caulking Needed
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_caulking_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_caulking_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="metal_caulking_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="metal_notes">Notes</label>
+                        <textarea id="metal_notes" name="metal_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Drainage System -->
+                <div class="inspection-item">
+                    <h4>Drainage System</h4>
+                    <p class="check-description">Clean out all drainage components and check functionality</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_gutters" value="checked">
+                                <span class="checkmark"></span>
+                                Gutters Need Cleaning
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_gutters_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_gutters_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_gutters_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_downspouts" value="checked">
+                                <span class="checkmark"></span>
+                                Downspouts Need Cleaning
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_downspouts_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_downspouts_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_downspouts_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_scuppers" value="checked">
+                                <span class="checkmark"></span>
+                                Scuppers Need Cleaning
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_scuppers_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_scuppers_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_scuppers_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_drains" value="checked">
+                                <span class="checkmark"></span>
+                                Drains Need Cleaning
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_drains_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_drains_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_drains_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_strainers" value="checked">
+                                <span class="checkmark"></span>
+                                Strainer Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_strainers_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_strainers_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_strainers_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_function" value="checked">
+                                <span class="checkmark"></span>
+                                Drainage Not Working Properly
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_function_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_function_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_function_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="drainage_clampingRings" value="checked">
+                                <span class="checkmark"></span>
+                                Clamping Ring Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_clampingRings_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_clampingRings_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drainage_clampingRings_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="drainage_notes">Notes</label>
+                        <textarea id="drainage_notes" name="drainage_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- HVAC Units -->
+                <div class="inspection-item">
+                    <h4>HVAC Units</h4>
+                    <p class="check-description">Check all HVAC components and connections</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_ductwork" value="checked">
+                                <span class="checkmark"></span>
+                                Ductwork Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_ductwork_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_ductwork_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_ductwork_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_doors" value="checked">
+                                <span class="checkmark"></span>
+                                Doors Not Securely Attached
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_doors_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_doors_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_doors_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_lines" value="checked">
+                                <span class="checkmark"></span>
+                                Line Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_lines_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_lines_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_lines_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_pipes" value="checked">
+                                <span class="checkmark"></span>
+                                Pipe Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_pipes_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_pipes_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_pipes_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_sheetMetal" value="checked">
+                                <span class="checkmark"></span>
+                                Sheet Metal Cabinet Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_sheetMetal_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_sheetMetal_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_sheetMetal_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_gaskets" value="checked">
+                                <span class="checkmark"></span>
+                                Gasket Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_gaskets_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_gaskets_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_gaskets_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="hvac_equipmentBase" value="checked">
+                                <span class="checkmark"></span>
+                                Equipment Base/Tie-in Issues
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_equipmentBase_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_equipmentBase_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="hvac_equipmentBase_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="hvac_notes">Notes</label>
+                        <textarea id="hvac_notes" name="hvac_notes" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- General Conditions Section -->
+            <div class="form-section" id="general-conditions">
+                <h3>General Conditions</h3>
+
+                <!-- Other Issues -->
+                <div class="inspection-item">
+                    <h4>Other Conditions</h4>
+                    <p class="check-description">Check for various issues and conditions</p>
+                    <div class="check-items">
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="other_oilDeposits" value="checked">
+                                <span class="checkmark"></span>
+                                Oil Deposits
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="other_oilDeposits_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_oilDeposits_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_oilDeposits_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="other_surfaceContamination" value="checked">
+                                <span class="checkmark"></span>
+                                Surface Contamination
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="other_surfaceContamination_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_surfaceContamination_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_surfaceContamination_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="other_softAreas" value="checked">
+                                <span class="checkmark"></span>
+                                Soft Areas
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="other_softAreas_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_softAreas_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_softAreas_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="other_vandalism" value="checked">
+                                <span class="checkmark"></span>
+                                Vandalism
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="other_vandalism_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_vandalism_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_vandalism_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="other_pondingWater" value="checked">
+                                <span class="checkmark"></span>
+                                Ponding Water
+                            </label>
+                            <div class="status-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="other_pondingWater_status" value="good"> Good
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_pondingWater_status" value="fair"> Fair
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="other_pondingWater_status" value="poor"> Poor
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="other_notes">Notes</label>
+                        <textarea id="other_notes" name="other_notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Maintenance Questions -->
+                <div class="inspection-item">
+                    <h4>Maintenance Assessment</h4>
+                    <div class="field-group">
+                        <label>Does the roof need cleaning?</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="roofNeedsCleaning" value="yes"> Yes
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="roofNeedsCleaning" value="no"> No
+                            </label>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label>Are there traffic patterns - are walkway pads needed?</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="walkwayPadsNeeded" value="yes"> Yes
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="walkwayPadsNeeded" value="no"> No
+                            </label>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="maintenanceNotes">Additional Maintenance Notes</label>
+                        <textarea id="maintenanceNotes" name="maintenanceNotes" rows="4"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary and Recommendations Section -->
+            <div class="form-section" id="summary-recommendations">
+                <h3>Summary and Recommendations</h3>
+
+                <div class="field-group">
+                    <label for="overallCondition">Overall Roof Condition</label>
+                    <select id="overallCondition" name="overallCondition" required>
+                        <option value="">Select condition</option>
+                        <option value="excellent">Excellent</option>
+                        <option value="good">Good</option>
+                        <option value="fair">Fair</option>
+                        <option value="poor">Poor</option>
+                        <option value="critical">Critical</option>
+                    </select>
+                </div>
+
+                <div class="field-group">
+                    <label for="immediateActions">Immediate Actions Required</label>
+                    <textarea id="immediateActions" name="immediateActions" rows="4" placeholder="List any immediate actions that need to be taken"></textarea>
+                </div>
+
+                <div class="field-group">
+                    <label for="recommendedMaintenance">Recommended Maintenance Actions</label>
+                    <textarea id="recommendedMaintenance" name="recommendedMaintenance" rows="4" placeholder="List recommended maintenance actions"></textarea>
+                </div>
+
+                <div class="field-group">
+                    <label for="nextInspectionDate">Next Recommended Inspection Date</label>
+                    <input type="date" id="nextInspectionDate" name="nextInspectionDate">
+                </div>
+
+                <div class="field-group">
+                    <label for="followUpActions">Follow-up Actions</label>
+                    <textarea id="followUpActions" name="followUpActions" rows="4" placeholder="Describe any follow-up actions or scheduling needed"></textarea>
+                </div>
+
+                <!-- FSR Services Maintenance Keys -->
+                <div class="maintenance-keys">
+                    <h4>FSR Services - Keys for Roof Maintenance</h4>
+                    <ul>
+                        <li>Keep roof clean and free of debris</li>
+                        <li>Keep drainage system clear and functional</li>
+                        <li>Restrict roof access to authorized personnel only</li>
+                        <li>Keep a log for roof access</li>
+                        <li>Contact FSR Services for proper roof maintenance</li>
+                    </ul>
+                    <div class="reminder">
+                        <strong>REMEMBER: There is no excuse to let your roof stay "out of sight, out of mind."</strong>
+                    </div>
+                </div>
+
+                <!-- Inspector Signature -->
+                <div class="signature-section">
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label for="inspectorSignature">Inspector Signature</label>
+                            <input type="text" id="inspectorSignature" name="inspectorSignature" placeholder="Type your name to sign">
+                        </div>
+                        <div class="field-group">
+                            <label for="signatureDate">Date Signed</label>
+                            <input type="date" id="signatureDate" name="signatureDate">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+
+        <!-- Form Navigation -->
+        <div class="form-nav-bottom">
+            <div class="nav-sections">
+                <button type="button" class="nav-section-btn active" data-section="inspection-info">Info</button>
+                <button type="button" class="nav-section-btn" data-section="exterior-assessment">Exterior</button>
+                <button type="button" class="nav-section-btn" data-section="interior-assessment">Interior</button>
+                <button type="button" class="nav-section-btn" data-section="roof-structure">Structure</button>
+                <button type="button" class="nav-section-btn" data-section="systems-assessment">Systems</button>
+                <button type="button" class="nav-section-btn" data-section="general-conditions">General</button>
+                <button type="button" class="nav-section-btn" data-section="summary-recommendations">Summary</button>
+            </div>
+        </div>
+
+        <!-- Form Controls -->
+        <div class="form-controls">
+            <button type="button" id="prevBtn" class="control-btn secondary">Previous</button>
+            <div class="control-group">
+                <button type="button" id="saveBtn" class="control-btn secondary">Save Progress</button>
+                <button type="button" id="printBtn" class="control-btn secondary">Print Report</button>
+                <button type="button" id="clearBtn" class="control-btn secondary">Clear Form</button>
+            </div>
+            <button type="button" id="nextBtn" class="control-btn primary">Next</button>
+            <button type="button" id="submitBtn" class="control-btn success" style="display: none;">Complete Inspection</button>
+        </div>
+
+        <!-- Auto-save indicator -->
+        <div class="auto-save-indicator" id="autoSaveIndicator">
+            <span class="save-status">Auto-saved</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

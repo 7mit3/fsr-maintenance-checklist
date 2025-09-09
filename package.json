@@ -1,0 +1,45 @@
+{
+  "name": "fsr-maintenance-checklist",
+  "version": "1.0.0",
+  "description": "FSR Services Roof Maintenance Checklist - Interactive maintenance inspection form for ongoing roof assessments",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server --port=3000",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "netlify deploy --prod",
+    "test": "echo 'No tests configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsrservices/fsr-maintenance-checklist.git"
+  },
+  "keywords": [
+    "roofing",
+    "maintenance",
+    "inspection",
+    "checklist",
+    "fsr-services",
+    "commercial-roofing",
+    "form",
+    "interactive",
+    "reinspection"
+  ],
+  "author": "FSR Services",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/fsrservices/fsr-maintenance-checklist/issues"
+  },
+  "homepage": "https://fsrservices.com",
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
